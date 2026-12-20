@@ -1,0 +1,10 @@
+streamlit>=1.40
+ollama
+faster-whisper
+sounddevice
+soundfile
+numpy
+pyttsx3
+webrtcvad-wheels
+edge-tts
+ddgs
